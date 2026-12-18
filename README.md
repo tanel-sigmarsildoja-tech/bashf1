@@ -1,0 +1,1 @@
+tehtud lotomäng bash funktsioonidega. algne ja funktsioonidega, siis mitme failina. käifita 1 fail funktsioonidena loto.sh, mitmefaili versioon lottery.sh. funktsioon on parem kui loetav ja arusaadav, mõnikord on suurem programm kergemini loetav ja jookseb ka kiiremini kui protseduurid on jagatud mitme faili vahel.
